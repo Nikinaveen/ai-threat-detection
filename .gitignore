@@ -1,0 +1,54 @@
+# Ignore everything by default
+*
+
+# Allow only specific files and folders
+
+# Core app files
+!cybershield_dashboard.py
+!requirements.txt
+!README.md
+!LICENSE
+!.gitignore
+
+# App directory (ML models)
+!app/
+!app/random_forest_model.pkl
+!app/gradient_boost_model.pkl
+!app/model.pkl
+
+# Data preprocessing and training
+!data/
+!data/data_preprocessing.py
+!data/predict.py
+!data/train_model.py
+
+# Source code
+!src/
+!src/packet_sniffer.py
+!src/real_time_dashboard.py
+
+# Scripts
+!Start_CyberShield.bat
+!Create_Desktop_Shortcut.bat
+!run_monitor.py
+!HOW_TO_RUN.md
+!create_placeholder_models.py
+
+# Screenshots for README
+!screenshots/
+!screenshots/**
+
+# Ignore unwanted files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints
+.vscode/
+.idea/
+venv/
+ENV/
+*.log
